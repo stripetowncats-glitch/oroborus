@@ -1,0 +1,30 @@
+# Oroborus Gem — Mythic abilities for Paper 1.21.11
+# Keep it in the offhand for Serpent's Grace and its Poison II melee passive.
+# Hold it in the main hand and right-click for Venom Cloud.
+# Sneak + right-click in the main hand to arm Oroborus Restricter.
+
+config-version: 4
+
+# Serpent's Grace passive melee poison
+passive-poison-seconds: 5
+passive-poison-level: 2
+
+# Venom Cloud settings (10-block radius; green smoke and dust particles)
+venom-cloud-radius: 10.0
+venom-cloud-duration-seconds: 5
+venom-cloud-poison-seconds: 30
+venom-cloud-poison-level: 3
+venom-cloud-slowness-seconds: 30
+venom-cloud-slowness-level: 2
+venom-cloud-lifesteal-percent: 50.0
+venom-cloud-cooldown-seconds: 14
+
+# Oroborus Restricter settings
+# Sneak + right-click arms the ability for 5 seconds. A melee hit on a player
+# blocks wind charges, shields and ender pearls for 8 seconds.
+oroborus-restricter-activation-seconds: 5
+oroborus-restricter-lock-seconds: 8
+oroborus-restricter-cooldown-seconds: 26
+
+# Set false to prevent active abilities and passive poison from affecting other players.
+affect-players: true

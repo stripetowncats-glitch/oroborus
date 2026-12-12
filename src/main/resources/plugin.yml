@@ -1,0 +1,15 @@
+name: OroborusGem
+version: 1.5.0
+main: com.arcforge.oroborus.OroborusGemPlugin
+api-version: '1.21.11'
+author: ArcForge
+description: Adds the Mythic Oroborus Gem and its serpent abilities and item-restriction skill to Paper 1.21.11.
+commands:
+  oroborus:
+    description: Give or manage the Mythic Oroborus Gem.
+    usage: /oroborus <give|reload|help>
+    aliases: [orogem, obgem]
+permissions:
+  oroborus.admin:
+    description: Allows giving the Oroborus Gem and reloading its config.
+    default: op
